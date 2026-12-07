@@ -11,7 +11,7 @@ requires 'Redis',               '2.000';
 requires 'IO::Socket::SSL', '2.099';
 requires 'DateTime::TimeZone', '2.72';
 requires 'List::MoreUtils', '0.430';
-requires 'JSON', '4.11';
+requires 'JSON', '4.12';
 requires 'LWP::UserAgent', '6.83';
 requires 'XML::Simple', '2.25';
 requires 'Nmap::Scanner', '1.0';
