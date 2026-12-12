@@ -1,6 +1,6 @@
 requires 'threads',             '2.26';
 requires 'Find::Lib',           '1.04';
-requires 'YAML::Tiny', '1.77';
+requires 'YAML::Tiny', '1.78';
 requires 'Masscan::Client', '0.21';
 requires 'Net::DNS', '1.58';
 requires 'WWW::Mechanize', '2.22';
