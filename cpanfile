@@ -19,7 +19,7 @@ requires 'Image::ExifTool', '13.68';
 requires 'Mojolicious', '9.55';
 requires 'OpenAI::API', '0.37';
 requires 'Try::Tiny', '0.32';
-requires 'Readonly', '2.05';
+requires 'Readonly', '2.06';
 requires 'URI', '5.40';
 requires 'HTML::LinkExtor', '3.87';
 requires 'HTTP::Request::Common', '7.04';
